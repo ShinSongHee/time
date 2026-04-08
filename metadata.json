@@ -1,0 +1,5 @@
+{
+  "name": "Zen Dash",
+  "description": "A minimalist personal dashboard with a real-time clock, dynamic greetings, and daily intentions.",
+  "requestFramePermissions": []
+}
